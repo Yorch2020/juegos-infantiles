@@ -1,17 +1,17 @@
 (function () {
   const JUEGOS = [
     { id: "memoria-pares", nombre: "Memoria de Pares", icono: "🃏", area: "logica", disponible: true },
-    { id: "contar-bichitos", nombre: "Contar Bichitos", icono: "🐞", area: "matematica", disponible: false },
-    { id: "sumas-frutas", nombre: "Sumas con Frutas", icono: "🍎", area: "matematica", disponible: false },
-    { id: "mas-o-menos", nombre: "¿Cuál tiene más?", icono: "⚖️", area: "matematica", disponible: false },
-    { id: "domino-numeros", nombre: "Dominó de Números", icono: "🀱", area: "matematica", disponible: false },
-    { id: "caza-letras", nombre: "Caza-Letras", icono: "🔤", area: "lenguaje", disponible: false },
-    { id: "forma-la-palabra", nombre: "Forma la Palabra", icono: "🧩", area: "lenguaje", disponible: false },
-    { id: "silabas", nombre: "Sílabas", icono: "📖", area: "lenguaje", disponible: false },
-    { id: "secuencia-colores", nombre: "Secuencia de Colores", icono: "🌈", area: "logica", disponible: false },
-    { id: "el-intruso", nombre: "El Intruso", icono: "🔍", area: "logica", disponible: false },
-    { id: "completa-patron", nombre: "Completa el Patrón", icono: "🔷", area: "logica", disponible: false },
-    { id: "empareja-sombras", nombre: "Empareja Sombras", icono: "🌑", area: "logica", disponible: false },
+    { id: "contar-bichitos", nombre: "Contar Bichitos", icono: "🐞", area: "matematica", disponible: true },
+    { id: "sumas-frutas", nombre: "Sumas con Frutas", icono: "🍎", area: "matematica", disponible: true },
+    { id: "mas-o-menos", nombre: "¿Cuál tiene más?", icono: "⚖️", area: "matematica", disponible: true },
+    { id: "domino-numeros", nombre: "Dominó de Números", icono: "🀱", area: "matematica", disponible: true },
+    { id: "caza-letras", nombre: "Caza-Letras", icono: "🔤", area: "lenguaje", disponible: true },
+    { id: "forma-la-palabra", nombre: "Forma la Palabra", icono: "🧩", area: "lenguaje", disponible: true },
+    { id: "silabas", nombre: "Sílabas", icono: "📖", area: "lenguaje", disponible: true },
+    { id: "secuencia-colores", nombre: "Secuencia de Colores", icono: "🌈", area: "logica", disponible: true },
+    { id: "el-intruso", nombre: "El Intruso", icono: "🔍", area: "logica", disponible: true },
+    { id: "completa-patron", nombre: "Completa el Patrón", icono: "🔷", area: "logica", disponible: true },
+    { id: "empareja-sombras", nombre: "Empareja Sombras", icono: "🌑", area: "logica", disponible: true },
   ];
 
   const COLOR_AREA = {

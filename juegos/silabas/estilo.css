@@ -1,0 +1,32 @@
+.palabra-armada {
+  font-size: 40px;
+  font-weight: 700;
+  min-height: 56px;
+  letter-spacing: 4px;
+}
+
+.palabra-armada .hueco-silaba {
+  display: inline-block;
+  min-width: 46px;
+  border-bottom: 4px solid var(--color-sombra);
+  margin: 0 2px;
+}
+
+.silabas-opciones {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.boton-silaba {
+  font-size: 30px;
+  font-weight: 700;
+  min-width: 90px;
+  min-height: 80px;
+  padding: 10px 18px;
+}
+
+.boton-silaba:disabled {
+  opacity: 0.4;
+}

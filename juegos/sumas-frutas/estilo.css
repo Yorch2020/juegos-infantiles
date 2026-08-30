@@ -1,0 +1,30 @@
+.cuenta-frutas {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  max-width: 800px;
+}
+
+.grupo-frutas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+  max-width: 320px;
+}
+
+.grupo-frutas span {
+  font-size: 40px;
+}
+
+.grupo-frutas span.quitada {
+  opacity: 0.25;
+  text-decoration: line-through;
+}
+
+.operador-cuenta {
+  font-size: 44px;
+  font-weight: 700;
+}

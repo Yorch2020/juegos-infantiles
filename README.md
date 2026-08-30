@@ -18,5 +18,5 @@ No hace falta instalar nada. Alcanza con abrir `index.html` con doble clic, o us
 ## Estado
 
 - [x] Estructura base y menú principal
-- [x] Juego piloto: Memoria de Pares
-- [ ] Resto del catálogo (ver DEFINICIONES.md §14)
+- [x] Catálogo completo: 12 juegos (matemática, lenguaje, memoria y lógica) — **primera entrega beta**
+- [ ] Ronda de prueba con el niño y ajustes según feedback

@@ -16,6 +16,14 @@
     return barajar(lista).slice(0, cantidad);
   }
 
+  // Arma un mazo de opciones para juegos de elegir/arrastrar: el valor correcto
+  // más distractores únicos tomados de `pool`, todo mezclado.
+  function opciones(correcto, pool, cantidadTotal) {
+    const candidatos = pool.filter((valor) => valor !== correcto);
+    const distractores = elegirSinRepetir(candidatos, cantidadTotal - 1);
+    return barajar([correcto, ...distractores]);
+  }
+
   window.JI = window.JI || {};
-  window.JI.aleatorio = { entero, barajar, elegirSinRepetir };
+  window.JI.aleatorio = { entero, barajar, elegirSinRepetir, opciones };
 })();

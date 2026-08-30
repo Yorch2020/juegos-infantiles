@@ -75,5 +75,5 @@
   }
 
   window.JI = window.JI || {};
-  window.JI.audio = { hablar, sonidoAcierto, sonidoError, sonidoFinal };
+  window.JI.audio = { hablar, sonidoAcierto, sonidoError, sonidoFinal, tono };
 })();

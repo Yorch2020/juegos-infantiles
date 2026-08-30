@@ -1,0 +1,23 @@
+.ficha-domino {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.destino .ficha-domino,
+.pieza-arrastrable .ficha-domino {
+  font-size: inherit;
+}
+
+.punto-domino {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--color-texto);
+}

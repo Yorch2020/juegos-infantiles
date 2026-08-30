@@ -1,0 +1,22 @@
+.tablero-colores {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  width: min(360px, 80vw);
+}
+
+.boton-color {
+  height: 110px;
+  border-radius: var(--radio);
+  opacity: 0.6;
+  transition: opacity 150ms ease, transform 150ms ease;
+}
+
+.boton-color.activo {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+.boton-color:disabled {
+  cursor: default;
+}

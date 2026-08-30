@@ -20,6 +20,7 @@
   raiz.appendChild(cabecera);
 
   const zonaPantallas = document.createElement("div");
+  zonaPantallas.className = "zona-pantallas";
   raiz.appendChild(zonaPantallas);
 
   let estado = null;

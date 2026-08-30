@@ -1,0 +1,12 @@
+.grupo-bichitos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  max-width: 640px;
+}
+
+.grupo-bichitos span {
+  font-size: 44px;
+  display: inline-block;
+}

@@ -1,0 +1,62 @@
+.cabecera-menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 32px;
+}
+
+.cabecera-menu h1 {
+  font-size: 34px;
+  margin: 0;
+}
+
+.contador-estrellas {
+  font-size: 26px;
+  font-weight: 700;
+  background: var(--color-blanco);
+  border-radius: 999px;
+  padding: 10px 22px;
+  box-shadow: 0 4px 0 var(--color-sombra);
+}
+
+.grilla-juegos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px;
+  padding: 0 32px 32px;
+  height: calc(100vh - 100px);
+  overflow-y: auto;
+}
+
+.tarjeta-juego {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 20px 12px;
+  min-height: 170px;
+  border-top: 8px solid var(--area-color, #ccc);
+}
+
+.tarjeta-juego .icono {
+  font-size: 52px;
+}
+
+.tarjeta-juego .nombre {
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.tarjeta-juego .estrellas-tarjeta {
+  font-size: 16px;
+}
+
+.tarjeta-juego.bloqueada {
+  opacity: 0.55;
+}
+
+.tarjeta-juego.bloqueada .candado {
+  font-size: 22px;
+}

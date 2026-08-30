@@ -1,0 +1,96 @@
+:root {
+  --color-fondo: #fef9f0;
+  --color-texto: #2d2a26;
+  --color-matematica: #ff8c42;
+  --color-lenguaje: #4d96ff;
+  --color-logica: #6bcb77;
+  --color-blanco: #ffffff;
+  --color-acierto: #4caf50;
+  --color-error: #ffb3b3;
+  --color-sombra: rgba(45, 42, 38, 0.15);
+  --radio: 22px;
+  --duracion: 250ms;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: "Segoe UI", Verdana, Arial, sans-serif;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  overflow: hidden;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: var(--radio);
+  background: var(--color-blanco);
+  color: var(--color-texto);
+  box-shadow: 0 4px 0 var(--color-sombra);
+  transition: transform var(--duracion), box-shadow var(--duracion);
+  min-width: 64px;
+  min-height: 64px;
+}
+
+button:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--color-sombra);
+}
+
+button:focus-visible {
+  outline: 4px solid #333;
+  outline-offset: 2px;
+}
+
+.boton-grande {
+  font-size: 28px;
+  font-weight: 700;
+  padding: 18px 28px;
+}
+
+.boton-icono {
+  font-size: 32px;
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+.aviso-orientacion {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: var(--color-fondo);
+  z-index: 999;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 28px;
+  padding: 40px;
+}
+
+@media (orientation: portrait) and (max-width: 900px) {
+  .aviso-orientacion {
+    display: flex;
+  }
+}

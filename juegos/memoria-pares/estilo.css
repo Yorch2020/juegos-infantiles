@@ -1,0 +1,43 @@
+.tablero {
+  display: grid;
+  gap: 10px;
+  justify-content: center;
+  align-content: center;
+}
+
+.tablero.nivel-facil {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.tablero.nivel-medio {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.tablero.nivel-dificil {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.carta {
+  width: 95px;
+  height: 95px;
+  font-size: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-blanco);
+  box-shadow: 0 4px 0 var(--color-sombra);
+}
+
+.carta.tapada {
+  background: var(--color-logica);
+  font-size: 36px;
+}
+
+.carta.resuelta {
+  opacity: 0.55;
+  box-shadow: none;
+}
+
+.carta:disabled {
+  cursor: default;
+}

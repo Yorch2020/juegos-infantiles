@@ -1,0 +1,30 @@
+.destino {
+  width: auto;
+  min-width: 130px;
+  height: 76px;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 6px 14px;
+  font-size: 20px;
+}
+
+.texto-palabra {
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+
+.hablar-palabra {
+  min-width: 40px;
+  min-height: 40px;
+  font-size: 18px;
+  padding: 4px;
+  box-shadow: none;
+  background: transparent;
+}
+
+.destino .pieza-arrastrable {
+  width: 56px;
+  height: 56px;
+  font-size: 30px;
+}

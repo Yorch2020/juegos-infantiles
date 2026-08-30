@@ -39,8 +39,9 @@
     const contenedor = document.createElement("div");
     contenedor.className = "pantalla";
     contenedor.innerHTML = `
+      <div class="trofeo-final">🏆</div>
+      <div class="mensaje-final">¡GANASTE!</div>
       <div class="estrellas-final">${"⭐".repeat(estrellas)}${"☆".repeat(3 - estrellas)}</div>
-      <div class="mensaje-final">¡Muy bien! 🎉</div>
       <div class="botonera-final">
         <button class="boton-grande" type="button">🔁 Jugar otra vez</button>
         <button class="boton-grande" type="button">🏠 Inicio</button>
@@ -52,6 +53,16 @@
     return contenedor;
   }
 
+  // Señal grande y breve de "¡correcto!" en el centro de la pantalla, para que
+  // el acierto sea inconfundible aunque el niño no lea o no haya sonido.
+  function destello(emoji) {
+    const el = document.createElement("div");
+    el.className = "destello-acierto";
+    el.textContent = emoji;
+    document.body.appendChild(el);
+    setTimeout(() => el.remove(), 700);
+  }
+
   window.JI = window.JI || {};
-  window.JI.ui = { crearCabecera, crearSelectorNiveles, crearPantallaFinal };
+  window.JI.ui = { crearCabecera, crearSelectorNiveles, crearPantallaFinal, destello };
 })();

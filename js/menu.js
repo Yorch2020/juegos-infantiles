@@ -5,6 +5,7 @@
     { id: "sumas-frutas", nombre: "Sumas con Frutas", icono: "🍎", area: "matematica", disponible: true },
     { id: "mas-o-menos", nombre: "¿Cuál tiene más?", icono: "⚖️", area: "matematica", disponible: true },
     { id: "domino-numeros", nombre: "Dominó de Números", icono: "🀱", area: "matematica", disponible: true },
+    { id: "numeros-hasta-50", nombre: "Números hasta 50", icono: "🔢", area: "matematica", disponible: true },
     { id: "caza-letras", nombre: "Caza-Letras", icono: "🔤", area: "lenguaje", disponible: true },
     { id: "forma-la-palabra", nombre: "Forma la Palabra", icono: "🧩", area: "lenguaje", disponible: true },
     { id: "silabas", nombre: "Sílabas", icono: "📖", area: "lenguaje", disponible: true },
@@ -12,12 +13,14 @@
     { id: "el-intruso", nombre: "El Intruso", icono: "🔍", area: "logica", disponible: true },
     { id: "completa-patron", nombre: "Completa el Patrón", icono: "🔷", area: "logica", disponible: true },
     { id: "empareja-sombras", nombre: "Empareja Sombras", icono: "🌑", area: "logica", disponible: true },
+    { id: "ingles-parejas", nombre: "Palabras en Inglés", icono: "🗣️", area: "ingles", disponible: true },
   ];
 
   const COLOR_AREA = {
     matematica: "var(--color-matematica)",
     lenguaje: "var(--color-lenguaje)",
     logica: "var(--color-logica)",
+    ingles: "var(--color-ingles)",
   };
 
   function crearTarjeta(juego) {

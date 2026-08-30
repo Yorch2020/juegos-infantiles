@@ -14,16 +14,18 @@
     cargarVoces();
   }
 
-  function hablar(texto) {
+  function hablar(texto, idioma) {
     if (!("speechSynthesis" in window)) return;
     try {
       speechSynthesis.cancel();
+      const lang = idioma || "es-ES";
       const mensaje = new SpeechSynthesisUtterance(texto);
-      mensaje.lang = "es-ES";
+      mensaje.lang = lang;
       mensaje.rate = 0.95;
       mensaje.pitch = 1.1;
-      const vozEspanol = voces.find((v) => v.lang && v.lang.startsWith("es"));
-      if (vozEspanol) mensaje.voice = vozEspanol;
+      const prefijo = lang.slice(0, 2);
+      const vozIdioma = voces.find((v) => v.lang && v.lang.startsWith(prefijo));
+      if (vozIdioma) mensaje.voice = vozIdioma;
       speechSynthesis.speak(mensaje);
     } catch (e) {
       // Sin voz disponible: el juego sigue funcionando solo con texto e íconos.

@@ -105,6 +105,7 @@
       JI.audio.sonidoAcierto();
       ronda.indiceEsperado++;
       if (ronda.indiceEsperado === ronda.entrada.silabas.length) {
+        JI.ui.destello("✅");
         estado.ronda++;
         setTimeout(siguienteRonda, 700);
       }

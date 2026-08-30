@@ -241,6 +241,12 @@ Todos los juegos comparten el mismo esqueleto para que agregar uno nuevo sea cop
 - **Mecánica:** una fila de fichas de dominó en la mesa y tres fichas en la mano. El niño arrastra la ficha cuyo extremo coincide con el de la mesa. En Difícil, un extremo muestra puntos y el otro la cifra escrita.
 - **Niveles:** Fácil 0–3 puntos · Medio 0–6 puntos · Difícil puntos contra cifra.
 
+#### 10.4b Números hasta 50
+- **Objetivo:** lectura y reconocimiento de números de dos cifras, con foco en las decenas exactas (10, 20, 30, 40, 50) y los números irregulares del 11 al 15, que son los que más cuesta memorizar a esta edad.
+- **Mecánica:** se muestran grupos de diez puntos (una fila por cada decena, más un resto de un color distinto) representando un número. El niño cuenta los grupos y toca la cifra correcta entre las opciones.
+- **Niveles:** Fácil 1–20 · Medio 1–35 · Difícil 1–50.
+- **Nota:** el número a adivinar se elige con más frecuencia entre las decenas exactas y el rango 11–15 que el resto, para dar más práctica justo donde más se necesita.
+
 ### Área: Lenguaje
 
 #### 10.5 Caza-Letras
@@ -286,6 +292,14 @@ Todos los juegos comparten el mismo esqueleto para que agregar uno nuevo sea cop
 - **Objetivo:** percepción visual y correspondencia forma-silueta.
 - **Mecánica:** una columna de objetos y otra de siluetas negras desordenadas. El niño arrastra cada objeto sobre su sombra.
 - **Niveles:** Fácil 3 pares · Medio 4 · Difícil 5 con siluetas parecidas.
+
+### Área: Inglés
+
+#### 10.13 Palabras en Inglés
+- **Objetivo:** vocabulario básico en inglés (animales, comida, partes de la casa) asociando dibujo con palabra escrita, con apoyo de pronunciación.
+- **Mecánica:** el niño arrastra cada dibujo hasta la tarjeta con su nombre en inglés. Cada tarjeta tiene un botón 🔊 que pronuncia la palabra en inglés al tocarlo (voz en `en-US`, separada de la voz en español del resto del sitio).
+- **Niveles:** Fácil 3 pares por ronda (2 rondas) · Medio 3 pares (3 rondas) · Difícil 4 pares (3 rondas).
+- **Riesgo conocido:** depende de que el navegador tenga una voz en inglés instalada, lo cual es menos seguro aún que la voz en español ya documentada en §17 para la tablet Huawei. Si falla, la palabra sigue visible por escrito en la tarjeta, así que el juego se puede completar igual, solo sin la pronunciación.
 
 ---
 
@@ -379,6 +393,8 @@ Un juego se considera listo cuando:
 | 9 | Juego piloto: Memoria de Pares | 2026-08-30 |
 | 10 | Nombre del sitio y repositorio: **Juegos Infantiles** (`juegos-infantiles`) | 2026-08-30 |
 | 11 | Dispositivo real de prueba: tablet Android Huawei, ~5 años de antigüedad (comprada ~2021) | 2026-08-30 |
+| 12 | Se agrega una 4ª área, **Inglés**, con su propio color (`--color-ingles`), para vocabulario básico en inglés | 2026-08-30 |
+| 13 | Feedback de acierto reforzado: un ícono ✅ grande cubre toda la pantalla brevemente en cada respuesta correcta (`JI.ui.destello`), y la pantalla final pasa de un texto sutil a un trofeo animado con "¡GANASTE!", para que el resultado sea inconfundible sin depender de que el niño lea o de que haya sonido | 2026-08-30 |
 
 ## 17. Riesgo conocido: navegador de la tablet Huawei
 

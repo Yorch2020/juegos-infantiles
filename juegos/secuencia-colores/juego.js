@@ -119,6 +119,7 @@
       if (estado.indiceJugador === estado.secuencia.length) {
         deshabilitarEntrada();
         JI.audio.sonidoAcierto();
+        JI.ui.destello("✅");
         estado.ronda++;
         setTimeout(siguienteRonda, 700);
       }

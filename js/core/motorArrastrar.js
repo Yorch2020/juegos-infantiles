@@ -109,6 +109,7 @@
         destino.dataset.ocupado = "true";
         pieza.classList.add("acierto");
         JI.audio.sonidoAcierto();
+        JI.ui.destello("✅");
         estado.destinosPendientes--;
         if (estado.destinosPendientes === 0) {
           estado.ronda++;

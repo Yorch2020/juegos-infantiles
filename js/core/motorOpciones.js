@@ -85,6 +85,7 @@
         boton.classList.add("acierto");
         opcionesEl.querySelectorAll("button").forEach((b) => (b.disabled = true));
         JI.audio.sonidoAcierto();
+        JI.ui.destello("✅");
         estado.ronda++;
         setTimeout(() => {
           estado.bloqueado = false;

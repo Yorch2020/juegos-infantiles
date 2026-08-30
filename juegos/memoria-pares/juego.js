@@ -116,6 +116,7 @@
         marcarResuelta(botonPrimero, primeraCarta);
         marcarResuelta(boton, carta);
         JI.audio.sonidoAcierto();
+        JI.ui.destello("✅");
         estado.paresResueltos++;
         estado.bloqueado = false;
         if (estado.paresResueltos === estado.totalPares) {

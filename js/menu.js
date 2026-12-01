@@ -6,6 +6,7 @@
     { id: "mas-o-menos", nombre: "¿Cuál tiene más?", icono: "⚖️", area: "matematica", disponible: true },
     { id: "domino-numeros", nombre: "Dominó de Números", icono: "🀱", area: "matematica", disponible: true },
     { id: "numeros-hasta-50", nombre: "Números hasta 50", icono: "🔢", area: "matematica", disponible: true },
+    { id: "numeros-hasta-100", nombre: "Misión 100", icono: "💯", area: "matematica", disponible: true },
     { id: "caza-letras", nombre: "Caza-Letras", icono: "🔤", area: "lenguaje", disponible: true },
     { id: "forma-la-palabra", nombre: "Forma la Palabra", icono: "🧩", area: "lenguaje", disponible: true },
     { id: "silabas", nombre: "Sílabas", icono: "📖", area: "lenguaje", disponible: true },

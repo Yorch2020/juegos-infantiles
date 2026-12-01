@@ -181,13 +181,16 @@ webproject/
     ├── sumas-frutas/
     ├── mas-o-menos/
     ├── domino-numeros/
+      ├── numeros-hasta-50/
+      ├── numeros-hasta-100/
     ├── caza-letras/
     ├── forma-la-palabra/
     ├── silabas/
     ├── secuencia-colores/
     ├── el-intruso/
     ├── completa-patron/
-    └── empareja-sombras/
+      ├── empareja-sombras/
+      └── ingles-parejas/
 ```
 
 ---
@@ -246,6 +249,12 @@ Todos los juegos comparten el mismo esqueleto para que agregar uno nuevo sea cop
 - **Mecánica:** se muestran grupos de diez puntos (una fila por cada decena, más un resto de un color distinto) representando un número. El niño cuenta los grupos y toca la cifra correcta entre las opciones.
 - **Niveles:** Fácil 1–20 · Medio 1–35 · Difícil 1–50.
 - **Nota:** el número a adivinar se elige con más frecuencia entre las decenas exactas y el rango 11–15 que el resto, para dar más práctica justo donde más se necesita.
+
+#### 10.4c Misión 100
+- **Objetivo:** comprender los números del 1 al 100 relacionando su nombre, orden, cantidad y composición en decenas y unidades.
+- **Mecánica:** rondas breves que alternan entre reconocer una cantidad agrupada en decenas y unidades, identificar un número escuchado, completar una secuencia, elegir el anterior o siguiente y comparar dos números.
+- **Niveles:** Fácil 1–30 · Medio 1–60 · Difícil 1–100.
+- **Refuerzo:** equivocarse no reduce las estrellas; cada partida completada recibe la recompensa completa.
 
 ### Área: Lenguaje
 

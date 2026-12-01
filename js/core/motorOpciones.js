@@ -6,6 +6,7 @@
       textoNiveles = "Elegí un nivel para jugar.",
       rondasPorNivel = { facil: 6, medio: 8, dificil: 8 },
       generarRonda,
+      calcularEstrellas: calcularEstrellasPersonalizado = null,
       contenedorId = "juego",
       urlInicio = "../../index.html",
     } = config;
@@ -101,6 +102,13 @@
     }
 
     function calcularEstrellas() {
+      if (calcularEstrellasPersonalizado) {
+        return calcularEstrellasPersonalizado({
+          errores: estado.errores,
+          totalRondas: estado.totalRondas,
+          nivel: estado.nivel,
+        });
+      }
       if (estado.errores === 0) return 3;
       if (estado.errores <= estado.totalRondas) return 2;
       return 1;

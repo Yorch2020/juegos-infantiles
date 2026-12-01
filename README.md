@@ -18,5 +18,5 @@ No hace falta instalar nada. Alcanza con abrir `index.html` con doble clic, o us
 ## Estado
 
 - [x] Estructura base y menú principal
-- [x] Catálogo completo: 12 juegos (matemática, lenguaje, memoria y lógica) — **primera entrega beta**
+- [x] Catálogo completo: 15 juegos (matemática, lenguaje, memoria, lógica e inglés) — **primera entrega beta**
 - [ ] Ronda de prueba con el niño y ajustes según feedback

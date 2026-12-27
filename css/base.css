@@ -25,7 +25,10 @@ html, body {
 
 body {
   font-family: "Segoe UI", Verdana, Arial, sans-serif;
-  background: var(--color-fondo);
+  background:
+    radial-gradient(circle at 12% 18%, rgba(77, 150, 255, 0.12) 0 70px, transparent 71px),
+    radial-gradient(circle at 88% 82%, rgba(107, 203, 119, 0.14) 0 90px, transparent 91px),
+    linear-gradient(160deg, #fffaf1 0%, #f7fbff 100%);
   color: var(--color-texto);
   -webkit-tap-highlight-color: transparent;
   user-select: none;

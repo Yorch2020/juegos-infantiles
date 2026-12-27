@@ -11,9 +11,26 @@
   <div class="aviso-orientacion">📱 Girá la pantalla para jugar mejor</div>
 
   <header class="cabecera-menu">
-    <h1>🎈 Juegos Infantiles</h1>
-    <div class="contador-estrellas" id="contador-estrellas">⭐ 0</div>
+    <div class="marca-menu">
+      <span class="marca-icono" aria-hidden="true">🎈</span>
+      <div>
+        <span class="marca-subtitulo">A jugar y aprender</span>
+        <h1>Juegos Infantiles</h1>
+      </div>
+    </div>
+    <div class="contador-estrellas" id="contador-estrellas" aria-label="Estrellas totales">
+      <span aria-hidden="true">⭐</span>
+      <strong>0</strong>
+    </div>
   </header>
+
+  <nav class="filtros-menu" id="filtros-menu" aria-label="Filtrar juegos por área">
+    <button class="filtro activo" type="button" data-area="todos">✨ Todos</button>
+    <button class="filtro" type="button" data-area="matematica">🧮 Matemática</button>
+    <button class="filtro" type="button" data-area="lenguaje">📚 Lenguaje</button>
+    <button class="filtro" type="button" data-area="logica">🧩 Lógica</button>
+    <button class="filtro" type="button" data-area="ingles">🗣️ Inglés</button>
+  </nav>
 
   <main class="grilla-juegos" id="grilla-juegos"></main>
 

@@ -51,7 +51,20 @@
   function iniciar() {
     const grilla = document.getElementById("grilla-juegos");
     JUEGOS.forEach((juego) => grilla.appendChild(crearTarjeta(juego)));
-    document.getElementById("contador-estrellas").textContent = `⭐ ${JI.progreso.estrellasTotales()}`;
+    const contador = document.getElementById("contador-estrellas");
+    contador.querySelector("strong").textContent = JI.progreso.estrellasTotales();
+
+    document.querySelectorAll(".filtro").forEach((filtro) => {
+      filtro.addEventListener("click", () => {
+        document.querySelectorAll(".filtro").forEach((item) => item.classList.remove("activo"));
+        filtro.classList.add("activo");
+        const area = filtro.dataset.area;
+        grilla.querySelectorAll(".tarjeta-juego").forEach((tarjeta, indice) => {
+          const visible = area === "todos" || JUEGOS[indice].area === area;
+          tarjeta.classList.toggle("oculta", !visible);
+        });
+      });
+    });
   }
 
   iniciar();

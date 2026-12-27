@@ -2,29 +2,103 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 20px 32px;
+  min-height: 92px;
+  padding: 14px 28px 10px;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.marca-menu {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.marca-icono {
+  display: grid;
+  width: 64px;
+  height: 64px;
+  place-items: center;
+  border-radius: 22px;
+  background: #fff;
+  font-size: 38px;
+  box-shadow: 0 7px 18px rgba(45, 42, 38, 0.12);
+  transform: rotate(-4deg);
+}
+
+.marca-subtitulo {
+  display: block;
+  margin-bottom: 1px;
+  color: #706b63;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .cabecera-menu h1 {
-  font-size: 34px;
+  font-size: clamp(28px, 3vw, 38px);
+  line-height: 1;
   margin: 0;
 }
 
 .contador-estrellas {
-  font-size: 26px;
-  font-weight: 700;
-  background: var(--color-blanco);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 58px;
+  padding: 8px 18px;
+  border: 3px solid #fff;
   border-radius: 999px;
-  padding: 10px 22px;
-  box-shadow: 0 4px 0 var(--color-sombra);
+  background: linear-gradient(135deg, #fff9d9, #fff);
+  color: #634000;
+  font-size: 24px;
+  box-shadow: 0 7px 18px rgba(45, 42, 38, 0.12);
+}
+
+.contador-estrellas strong {
+  font-weight: 700;
+}
+
+.filtros-menu {
+  display: flex;
+  gap: 8px;
+  padding: 10px 28px 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.filtros-menu::-webkit-scrollbar {
+  display: none;
+}
+
+.filtro {
+  min-width: auto;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 2px solid transparent;
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 3px 10px rgba(45, 42, 38, 0.08);
+  font-size: 16px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.filtro.activo {
+  border-color: #4d96ff;
+  background: #4d96ff;
+  color: #fff;
+  box-shadow: 0 5px 0 #2f70c3;
 }
 
 .grilla-juegos {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 18px;
-  padding: 0 32px 32px;
-  height: calc(100vh - 100px);
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  grid-auto-rows: 180px;
+  gap: 14px;
+  padding: 8px 28px 24px;
+  height: calc(100vh - 152px);
   overflow-y: auto;
 }
 
@@ -33,24 +107,65 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  padding: 20px 12px;
-  min-height: 170px;
-  border-top: 8px solid var(--area-color, #ccc);
+  position: relative;
+  gap: 7px;
+  min-height: 180px;
+  padding: 18px 10px 12px;
+  border: 3px solid rgba(255, 255, 255, 0.95);
+  background:
+    linear-gradient(155deg, rgba(255, 255, 255, 0.98) 0 68%, var(--area-color, #ccc) 68% 100%);
+  box-shadow: 0 9px 0 rgba(45, 42, 38, 0.09), 0 14px 24px rgba(45, 42, 38, 0.08);
+  overflow: hidden;
+}
+
+.tarjeta-juego::before {
+  content: "";
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  top: -68px;
+  right: -55px;
+  border: 16px solid var(--area-color, #ccc);
+  border-radius: 50%;
+  opacity: 0.16;
+}
+
+.tarjeta-juego:hover,
+.tarjeta-juego:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 13px 0 rgba(45, 42, 38, 0.09), 0 18px 28px rgba(45, 42, 38, 0.11);
 }
 
 .tarjeta-juego .icono {
-  font-size: 52px;
+  display: grid;
+  width: 82px;
+  height: 82px;
+  place-items: center;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.88);
+  font-size: 58px;
+  line-height: 1;
+  box-shadow: 0 6px 14px rgba(45, 42, 38, 0.1);
+  z-index: 1;
 }
 
 .tarjeta-juego .nombre {
-  font-size: 20px;
+  max-width: 150px;
+  min-height: 44px;
+  font-size: clamp(16px, 1.5vw, 20px);
+  line-height: 1.08;
   font-weight: 700;
   text-align: center;
+  z-index: 1;
 }
 
 .tarjeta-juego .estrellas-tarjeta {
   font-size: 16px;
+  z-index: 1;
+}
+
+.tarjeta-juego.oculta {
+  display: none;
 }
 
 .tarjeta-juego.bloqueada {
@@ -59,4 +174,53 @@
 
 .tarjeta-juego.bloqueada .candado {
   font-size: 22px;
+}
+
+@media (max-width: 700px), (orientation: portrait) {
+  .cabecera-menu {
+    min-height: 82px;
+    padding: 10px 16px 8px;
+  }
+
+  .marca-icono {
+    width: 54px;
+    height: 54px;
+    font-size: 32px;
+  }
+
+  .marca-subtitulo {
+    display: none;
+  }
+
+  .cabecera-menu h1 {
+    font-size: 24px;
+  }
+
+  .contador-estrellas {
+    min-height: 50px;
+    padding: 7px 12px;
+    font-size: 20px;
+  }
+
+  .filtros-menu {
+    padding: 8px 16px 4px;
+  }
+
+  .grilla-juegos {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    grid-auto-rows: 168px;
+    height: calc(100vh - 138px);
+    gap: 10px;
+    padding: 8px 16px 20px;
+  }
+
+  .tarjeta-juego {
+    min-height: 168px;
+  }
+
+  .tarjeta-juego .icono {
+    width: 72px;
+    height: 72px;
+    font-size: 50px;
+  }
 }

@@ -7,14 +7,17 @@
     { id: "domino-numeros", nombre: "Dominó de Números", icono: "🀱", area: "matematica", disponible: true },
     { id: "numeros-hasta-50", nombre: "Números hasta 50", icono: "🔢", area: "matematica", disponible: true },
     { id: "numeros-hasta-100", nombre: "Misión 100", icono: "💯", area: "matematica", disponible: true },
+    { id: "la-tiendita", nombre: "La Tiendita", icono: "🛒", area: "matematica", disponible: true },
     { id: "caza-letras", nombre: "Caza-Letras", icono: "🔤", area: "lenguaje", disponible: true },
     { id: "forma-la-palabra", nombre: "Forma la Palabra", icono: "🧩", area: "lenguaje", disponible: true },
     { id: "silabas", nombre: "Sílabas", icono: "📖", area: "lenguaje", disponible: true },
+    { id: "cazadora-rimas", nombre: "Cazadora de Rimas", icono: "🎤", area: "lenguaje", disponible: true },
     { id: "secuencia-colores", nombre: "Secuencia de Colores", icono: "🌈", area: "logica", disponible: true },
     { id: "el-intruso", nombre: "El Intruso", icono: "🔍", area: "logica", disponible: true },
     { id: "completa-patron", nombre: "Completa el Patrón", icono: "🔷", area: "logica", disponible: true },
     { id: "empareja-sombras", nombre: "Empareja Sombras", icono: "🌑", area: "logica", disponible: true },
     { id: "rompecabezas", nombre: "Rompecabezas 3x3", icono: "🧩", area: "logica", disponible: true },
+    { id: "ordena-historia", nombre: "Ordena la Historia", icono: "📚", area: "logica", disponible: true },
     { id: "ingles-parejas", nombre: "Palabras en Inglés", icono: "🗣️", area: "ingles", disponible: true },
   ];
 

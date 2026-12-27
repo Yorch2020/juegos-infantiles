@@ -256,61 +256,76 @@ Todos los juegos comparten el mismo esqueleto para que agregar uno nuevo sea cop
 - **Niveles:** Fácil 1–30 · Medio 1–60 · Difícil 1–100.
 - **Refuerzo:** equivocarse no reduce las estrellas; cada partida completada recibe la recompensa completa.
 
+#### 10.5 La Tiendita
+- **Objetivo:** practicar sumas y relacionar precios con cantidades de monedas.
+- **Mecánica:** observar dos productos con sus precios y elegir cuántas monedas se necesitan para comprarlos juntos.
+- **Niveles:** Fácil total hasta 5 · Medio hasta 10 · Difícil hasta 20.
+
 ### Área: Lenguaje
 
-#### 10.5 Caza-Letras
+#### 10.6 Caza-Letras
 - **Objetivo:** reconocer la letra inicial de una palabra.
 - **Mecánica:** se muestra un dibujo (🐘) y se escucha su nombre. El niño toca, entre varias letras grandes, la que empieza la palabra.
 - **Niveles:** Fácil 3 opciones muy distintas · Medio 4 opciones · Difícil 4 opciones con letras confundibles (b/d, p/q, m/n).
 
-#### 10.6 Forma la Palabra
+#### 10.7 Forma la Palabra
 - **Objetivo:** composición de palabras cortas letra por letra.
 - **Mecánica:** un dibujo y casillas vacías debajo. El niño arrastra las letras desordenadas a su casilla. Las casillas correctas se fijan y no se pueden mover.
 - **Niveles:** Fácil 3 letras (SOL, PAN) · Medio 4 letras (CASA, GATO) · Difícil 5 letras (PERRO, LIBRO).
 
-#### 10.7 Sílabas
+#### 10.8 Sílabas
 - **Objetivo:** conciencia silábica, base de la lectura fluida.
 - **Mecánica:** un dibujo y dos o tres bloques de sílabas mezclados con distractores. El niño toca las sílabas en orden para formar la palabra, escuchándolas al tocarlas.
 - **Niveles:** Fácil 2 sílabas · Medio 3 sílabas · Difícil 3 sílabas con distractores parecidos.
 
+#### 10.9 Cazadora de Rimas
+- **Objetivo:** reconocer palabras que comparten sonidos finales y fortalecer la conciencia fonológica.
+- **Mecánica:** escuchar o leer una palabra y elegir, entre dibujos y palabras, la que rima con ella.
+- **Niveles:** Fácil 3 opciones · Medio y Difícil 4 opciones.
+
 ### Área: Memoria y lógica
 
-#### 10.8 Memoria de Pares *(juego piloto)*
+#### 10.10 Memoria de Pares *(juego piloto)*
 - **Objetivo:** memoria visual de trabajo y atención sostenida.
 - **Mecánica:** tarjetas boca abajo. El niño destapa dos; si coinciden quedan destapadas con una animación de celebración, si no se vuelven a tapar.
 - **Niveles:** Fácil 3 pares (6 tarjetas) · Medio 6 pares (12) · Difícil 8 pares (16).
 - **Variantes de contenido:** pares idénticos (Fácil), animal con su cría o número con su cantidad (Difícil).
 
-#### 10.9 Secuencia de Colores
+#### 10.11 Secuencia de Colores
 - **Objetivo:** memoria secuencial y atención auditiva/visual.
 - **Mecánica:** cuatro botones grandes de colores se iluminan con un sonido propio en una secuencia; el niño la repite. Cada ronda agrega un paso.
 - **Niveles:** Fácil hasta 4 pasos · Medio hasta 6 · Difícil hasta 8.
 - **Nota:** se puede repetir la secuencia con el botón 🔊 sin perder la ronda.
 
-#### 10.10 El Intruso
+#### 10.12 El Intruso
 - **Objetivo:** clasificación y categorización.
 - **Mecánica:** cuatro elementos, tres de una categoría y uno ajeno (tres frutas y un auto). El niño toca el que no pertenece.
 - **Niveles:** Fácil categorías muy distintas · Medio categorías cercanas · Difícil por atributo (todos rojos menos uno).
 
-#### 10.11 Completa el Patrón
+#### 10.13 Completa el Patrón
 - **Objetivo:** reconocimiento de patrones y razonamiento inductivo.
 - **Mecánica:** una secuencia con un hueco al final (🔴🔵🔴🔵❓). El niño arrastra la pieza correcta.
 - **Niveles:** Fácil patrón AB · Medio ABC · Difícil AABB y hueco en el medio.
 
-#### 10.12 Empareja Sombras
+#### 10.14 Empareja Sombras
 - **Objetivo:** percepción visual y correspondencia forma-silueta.
 - **Mecánica:** una columna de objetos y otra de siluetas negras desordenadas. El niño arrastra cada objeto sobre su sombra.
 - **Niveles:** Fácil 3 pares · Medio 4 · Difícil 5 con siluetas parecidas.
 
-#### 10.13 Rompecabezas 3x3
+#### 10.15 Rompecabezas 3x3
 - **Objetivo:** percepción visual, razonamiento espacial y relación entre partes y todo.
 - **Mecánica:** completar una de varias ilustraciones locales de nueve piezas, usando el mouse para arrastrarlas al tablero o seleccionando una pieza y luego su casilla. La imagen de referencia se puede consultar cuando se necesite.
 - **Audio:** no reproduce instrucciones habladas; las instrucciones permanecen visibles en pantalla.
 - **Reglas:** sin cronómetro ni penalizaciones; las piezas colocadas correctamente quedan fijas y completar el tablero otorga estrellas.
 
+#### 10.16 Ordena la Historia
+- **Objetivo:** desarrollar comprensión temporal, secuenciación y narración.
+- **Mecánica:** ordenar escenas ilustradas para contar una historia desde el principio; se puede borrar el orden y volver a intentarlo antes de revisar.
+- **Niveles:** Fácil 3 escenas · Medio y Difícil 4 escenas.
+
 ### Área: Inglés
 
-#### 10.14 Palabras en Inglés
+#### 10.17 Palabras en Inglés
 - **Objetivo:** vocabulario básico en inglés (animales, comida, partes de la casa) asociando dibujo con palabra escrita, con apoyo de pronunciación.
 - **Mecánica:** el niño arrastra cada dibujo hasta la tarjeta con su nombre en inglés. Cada tarjeta tiene un botón 🔊 que pronuncia la palabra en inglés al tocarlo (voz en `en-US`, separada de la voz en español del resto del sitio).
 - **Niveles:** Fácil 3 pares por ronda (2 rondas) · Medio 3 pares (3 rondas) · Difícil 4 pares (3 rondas).

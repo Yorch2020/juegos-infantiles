@@ -1,0 +1,59 @@
+.objetivo-rima {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.objetivo-rima span {
+  font-size: 80px;
+}
+
+.objetivo-rima strong {
+  font-size: 42px;
+  text-transform: capitalize;
+}
+
+.instruccion-rima {
+  margin: 8px 0 0;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.opciones-respuesta .opcion-rima {
+  display: flex;
+  min-width: 130px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: 24px;
+  text-transform: capitalize;
+}
+
+.emoji-rima {
+  font-size: 40px;
+}
+
+@media (max-width: 560px) {
+  .objetivo-rima span {
+    font-size: 64px;
+  }
+
+  .objetivo-rima strong {
+    font-size: 34px;
+  }
+
+  .instruccion-rima {
+    font-size: 21px;
+  }
+
+  .opciones-respuesta .opcion-rima {
+    min-width: 105px;
+    font-size: 20px;
+  }
+
+  .emoji-rima {
+    font-size: 34px;
+  }
+}

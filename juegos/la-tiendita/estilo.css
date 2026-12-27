@@ -1,0 +1,62 @@
+.pregunta-tiendita {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.pregunta-tiendita p {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.productos-tiendita {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.producto-tiendita {
+  display: flex;
+  min-width: 140px;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 16px;
+  border-radius: var(--radio);
+  background: #fff;
+  box-shadow: 0 4px 0 var(--color-sombra);
+  font-size: 20px;
+}
+
+.producto-tiendita strong {
+  color: #8a5200;
+}
+
+.emoji-producto,
+.suma-tiendita {
+  font-size: 48px;
+}
+
+@media (max-width: 560px) {
+  .pregunta-tiendita p {
+    font-size: 20px;
+  }
+
+  .productos-tiendita {
+    gap: 8px;
+  }
+
+  .producto-tiendita {
+    min-width: 105px;
+    padding: 8px;
+    font-size: 16px;
+  }
+
+  .emoji-producto,
+  .suma-tiendita {
+    font-size: 38px;
+  }
+}

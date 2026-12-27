@@ -1,0 +1,164 @@
+.pantalla-rompecabezas {
+  justify-content: flex-start;
+  gap: 8px;
+  padding: 8px 16px 12px;
+}
+
+.pantalla-rompecabezas .instruccion {
+  font-size: clamp(20px, 2.5vh, 26px);
+}
+
+.controles-rompecabezas {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.boton-control-rompecabezas {
+  min-height: 52px;
+  padding: 8px 16px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.nombre-imagen-rompecabezas {
+  min-height: 22px;
+  color: #5a5148;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.boton-control-rompecabezas[aria-pressed="true"] {
+  background: #fff2b8;
+}
+
+.area-rompecabezas {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(20px, 5vw, 64px);
+  width: min(100%, 820px);
+  min-height: 0;
+  margin: 0 auto;
+}
+
+.seccion-piezas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.seccion-piezas h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.tablero-rompecabezas,
+.bandeja-rompecabezas {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+  gap: 3px;
+  width: min(52vh, 36vw, 360px);
+  aspect-ratio: 1;
+  padding: 4px;
+  border: 4px solid #fff;
+  border-radius: 18px;
+  background: #dff2ff;
+  box-shadow: 0 7px 0 var(--color-sombra);
+}
+
+.destino-rompecabezas,
+.pieza-rompecabezas {
+  min-width: 0;
+  min-height: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border-radius: 5px;
+  box-shadow: none;
+}
+
+.destino-rompecabezas {
+  border: 2px dashed rgba(45, 42, 38, 0.28);
+  background-color: rgba(255, 255, 255, 0.58);
+}
+
+.tablero-rompecabezas.mostrando-modelo {
+  background-image: var(--imagen-rompecabezas);
+  background-size: 100% 100%;
+}
+
+.tablero-rompecabezas.mostrando-modelo .destino-rompecabezas.vacio {
+  background-color: transparent;
+}
+
+.pieza-rompecabezas {
+  border: 2px solid #fff;
+  background-image: var(--imagen-rompecabezas);
+  background-repeat: no-repeat;
+  background-size: 300% 300%;
+  cursor: grab;
+  touch-action: none;
+}
+
+.pieza-rompecabezas:active,
+.pieza-rompecabezas.arrastrando {
+  cursor: grabbing;
+}
+
+.pieza-rompecabezas.seleccionada {
+  outline: 4px solid #ffb52e;
+  outline-offset: -4px;
+  transform: scale(0.93);
+}
+
+.pieza-rompecabezas.colocada {
+  cursor: default;
+}
+
+.destino-rompecabezas.error-suave {
+  animation: temblor var(--duracion) ease-in-out;
+  background-color: #ffe1d6;
+}
+
+.estado-rompecabezas {
+  min-height: 28px;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+}
+
+@media (max-width: 760px) and (orientation: landscape) {
+  .area-rompecabezas {
+    gap: 12px;
+  }
+
+  .tablero-rompecabezas,
+  .bandeja-rompecabezas {
+    width: min(48vh, 38vw, 300px);
+  }
+}
+
+@media (max-width: 600px) {
+  .pantalla-rompecabezas {
+    overflow-y: auto;
+  }
+
+  .area-rompecabezas {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .tablero-rompecabezas,
+  .bandeja-rompecabezas {
+    width: min(68vw, 34vh, 260px);
+  }
+
+  .estado-rompecabezas {
+    font-size: 16px;
+  }
+}

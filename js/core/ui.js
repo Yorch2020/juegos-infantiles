@@ -1,15 +1,21 @@
 (function () {
-  function crearCabecera({ titulo, onInicio, textoInstruccion }) {
+  function crearCabecera({ titulo, onInicio, textoInstruccion, mostrarSonido = true }) {
     const cabecera = document.createElement("div");
     cabecera.className = "cabecera-juego";
     cabecera.innerHTML = `
       <button class="boton-icono" type="button" aria-label="Volver al inicio">🏠</button>
       <div class="titulo-juego">${titulo}</div>
-      <button class="boton-icono" type="button" aria-label="Escuchar instrucción">🔊</button>
+      ${
+        mostrarSonido
+          ? `<button class="boton-icono" type="button" aria-label="Escuchar instrucción">🔊</button>`
+          : `<span class="boton-icono" aria-hidden="true"></span>`
+      }
     `;
     const [botonInicio, botonSonido] = cabecera.querySelectorAll("button");
     botonInicio.addEventListener("click", onInicio);
-    botonSonido.addEventListener("click", () => window.JI.audio.hablar(textoInstruccion()));
+    if (mostrarSonido) {
+      botonSonido.addEventListener("click", () => window.JI.audio.hablar(textoInstruccion()));
+    }
     return cabecera;
   }
 

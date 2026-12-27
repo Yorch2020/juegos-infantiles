@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <linearGradient id="cieloSelva" x2="0" y2="1">
+      <stop stop-color="#8be3d1"/>
+      <stop offset="1" stop-color="#e0f7af"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#cieloSelva)"/>
+  <circle cx="237" cy="54" r="29" fill="#ffdc62"/>
+  <path d="M0 198q66-48 132 0t168-9v111H0Z" fill="#75c85d"/>
+  <path d="M0 233q78-37 156 0t144-5v72H0Z" fill="#43a85c"/>
+  <g fill="#2a9061">
+    <path d="M17 169q-3-52 28-81 31 29 27 81Z"/>
+    <path d="M235 171q-3-70 31-105 34 35 30 105Z"/>
+    <path d="M52 197q-2-47 23-69 27 23 23 69Z" fill="#3bab69"/>
+  </g>
+  <g transform="translate(149 178)">
+    <path d="M-52 34q-23-10-24-32-2-29 27-42l-7-25q24 5 37 22 44-4 61 31l27 13-13 21-29-4q-15 23-48 19l-8 28h-20Z" fill="#54bb73" stroke="#338c58" stroke-width="5" stroke-linejoin="round"/>
+    <path d="m-35-37-3-24 20 19m8 0 6-26 15 28" fill="#ff9b6a" stroke="#338c58" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="28" cy="-20" r="5" fill="#26344b"/>
+    <circle cx="12" cy="-4" r="4" fill="#ffde65"/>
+    <circle cx="34" cy="3" r="4" fill="#ffde65"/>
+    <path d="M-44 58h17m12 0h17" stroke="#338c58" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <path d="M0 40q35 0 38 24-23 20-47-2m279-7q33-1 42 25-25 19-48-4" fill="#fff" opacity=".85"/>
+  <g fill="#fff4c2">
+    <circle cx="97" cy="245" r="4"/>
+    <circle cx="215" cy="263" r="5"/>
+    <circle cx="42" cy="222" r="3"/>
+  </g>
+</svg>

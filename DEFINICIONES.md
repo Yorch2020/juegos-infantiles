@@ -302,9 +302,15 @@ Todos los juegos comparten el mismo esqueleto para que agregar uno nuevo sea cop
 - **Mecánica:** una columna de objetos y otra de siluetas negras desordenadas. El niño arrastra cada objeto sobre su sombra.
 - **Niveles:** Fácil 3 pares · Medio 4 · Difícil 5 con siluetas parecidas.
 
+#### 10.13 Rompecabezas 3x3
+- **Objetivo:** percepción visual, razonamiento espacial y relación entre partes y todo.
+- **Mecánica:** completar una de varias ilustraciones locales de nueve piezas, usando el mouse para arrastrarlas al tablero o seleccionando una pieza y luego su casilla. La imagen de referencia se puede consultar cuando se necesite.
+- **Audio:** no reproduce instrucciones habladas; las instrucciones permanecen visibles en pantalla.
+- **Reglas:** sin cronómetro ni penalizaciones; las piezas colocadas correctamente quedan fijas y completar el tablero otorga estrellas.
+
 ### Área: Inglés
 
-#### 10.13 Palabras en Inglés
+#### 10.14 Palabras en Inglés
 - **Objetivo:** vocabulario básico en inglés (animales, comida, partes de la casa) asociando dibujo con palabra escrita, con apoyo de pronunciación.
 - **Mecánica:** el niño arrastra cada dibujo hasta la tarjeta con su nombre en inglés. Cada tarjeta tiene un botón 🔊 que pronuncia la palabra en inglés al tocarlo (voz en `en-US`, separada de la voz en español del resto del sitio).
 - **Niveles:** Fácil 3 pares por ronda (2 rondas) · Medio 3 pares (3 rondas) · Difícil 4 pares (3 rondas).
@@ -364,7 +370,7 @@ Todos los juegos comparten el mismo esqueleto para que agregar uno nuevo sea cop
 | **4** | Matemática: Contar Bichitos, Sumas con Frutas, ¿Cuál tiene más? | Área de matemática completa |
 | **5** | Lenguaje: Caza-Letras, Forma la Palabra, Sílabas | Área de lenguaje completa |
 | **6** | Arrastrar y soltar: Dominó de Números, Empareja Sombras, Completa el Patrón | Mecánica de arrastre consolidada |
-| **7** | Lógica: Secuencia de Colores, El Intruso | Catálogo completo |
+| **7** | Lógica: Secuencia de Colores, El Intruso, Rompecabezas 3x3 | Catálogo completo |
 | **8** | *(Opcional)* Service Worker para uso sin conexión | El sitio funciona offline en la tablet |
 
 > **La fase 3 es deliberadamente temprana.** Probar en el dispositivo real con el niño antes de construir doce juegos evita rehacer todo por un problema de tamaño de botones o de voz.

@@ -14,6 +14,7 @@
     { id: "el-intruso", nombre: "El Intruso", icono: "🔍", area: "logica", disponible: true },
     { id: "completa-patron", nombre: "Completa el Patrón", icono: "🔷", area: "logica", disponible: true },
     { id: "empareja-sombras", nombre: "Empareja Sombras", icono: "🌑", area: "logica", disponible: true },
+    { id: "rompecabezas", nombre: "Rompecabezas 3x3", icono: "🧩", area: "logica", disponible: true },
     { id: "ingles-parejas", nombre: "Palabras en Inglés", icono: "🗣️", area: "ingles", disponible: true },
   ];
 

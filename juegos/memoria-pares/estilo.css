@@ -14,12 +14,12 @@
 }
 
 .tablero.nivel-dificil {
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
 }
 
 .carta {
-  width: min(95px, 20vw, 15vh);
-  height: min(95px, 20vw, 15vh);
+  width: min(95px, 18vw, 14vh);
+  height: min(95px, 18vw, 14vh);
   font-size: min(46px, 9vw, 7vh);
   display: flex;
   align-items: center;

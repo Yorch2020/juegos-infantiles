@@ -2,11 +2,23 @@
   const ID_JUEGO = "memoria-pares";
   const TITULO = "Memoria de Pares";
   const EMOJIS = ["🐶", "🐱", "🐰", "🐻", "🦁", "🐸", "🐵", "🐷", "🐮", "🐔", "🦊", "🐨"];
+  const PAREJAS_DIFICILES = [
+    { clave: "perro", primera: "🐶", segunda: "🐕" },
+    { clave: "gato", primera: "🐱", segunda: "🐈" },
+    { clave: "conejo", primera: "🐰", segunda: "🥕" },
+    { clave: "oso", primera: "🐻", segunda: "🍯" },
+    { clave: "tres", primera: "3", segunda: "🍎🍎🍎" },
+    { clave: "cuatro", primera: "4", segunda: "🍓🍓🍓🍓" },
+    { clave: "cinco", primera: "5", segunda: "⭐️⭐️⭐️⭐️⭐️" },
+    { clave: "seis", primera: "6", segunda: "🟦🟦🟦🟦🟦🟦" },
+    { clave: "casa", primera: "🏠", segunda: "🔑" },
+    { clave: "leon", primera: "🦁", segunda: "👑" },
+  ];
 
   const CONFIG_NIVELES = {
     facil: { pares: 3, clase: "nivel-facil" },
     medio: { pares: 6, clase: "nivel-medio" },
-    dificil: { pares: 8, clase: "nivel-dificil" },
+    dificil: { pares: 10, clase: "nivel-dificil" },
   };
 
   const raiz = document.getElementById("juego");
@@ -46,13 +58,24 @@
 
   function iniciarPartida(nivel) {
     const { pares } = CONFIG_NIVELES[nivel];
-    const emojisElegidos = JI.aleatorio.barajar(EMOJIS).slice(0, pares);
-    const cartas = JI.aleatorio.barajar(
-      emojisElegidos.flatMap((emoji, indice) => [
-        { id: indice + "a", emoji, resuelta: false },
-        { id: indice + "b", emoji, resuelta: false },
-      ])
-    );
+    let cartas;
+
+    if (nivel === "dificil") {
+      cartas = JI.aleatorio.barajar(
+        JI.aleatorio.barajar(PAREJAS_DIFICILES).slice(0, pares).flatMap((pareja, indice) => [
+          { id: indice + "a", clave: pareja.clave, imagen: pareja.primera, resuelta: false },
+          { id: indice + "b", clave: pareja.clave, imagen: pareja.segunda, resuelta: false },
+        ])
+      );
+    } else {
+      const emojisElegidos = JI.aleatorio.barajar(EMOJIS).slice(0, pares);
+      cartas = JI.aleatorio.barajar(
+        emojisElegidos.flatMap((emoji, indice) => [
+          { id: indice + "a", clave: emoji, imagen: emoji, resuelta: false },
+          { id: indice + "b", clave: emoji, imagen: emoji, resuelta: false },
+        ])
+      );
+    }
 
     estado = {
       nivel,
@@ -111,7 +134,7 @@
 
     const botonPrimero = zonaPantallas.querySelectorAll(".carta")[indicePrimero];
 
-    if (primeraCarta.emoji === carta.emoji) {
+    if (primeraCarta.clave === carta.clave) {
       setTimeout(() => {
         marcarResuelta(botonPrimero, primeraCarta);
         marcarResuelta(boton, carta);
@@ -143,7 +166,7 @@
   function destapar(boton, carta) {
     boton.classList.remove("tapada");
     boton.classList.add("volteada");
-    boton.textContent = carta.emoji;
+    boton.textContent = carta.imagen;
   }
 
   function tapar(boton) {
